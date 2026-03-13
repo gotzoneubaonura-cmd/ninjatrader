@@ -1,0 +1,2 @@
+# ninjatrader
+add on indicator
